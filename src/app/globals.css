@@ -1,26 +1,29 @@
-@import "tailwindcss";
+/* Google Fonts theke Playfair Display o Poppins font import kora hocche */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
 
+/* Tailwind CSS-er base, components, o utilities import kora hocche */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS variables hisebe Luxora brand-er color palette set kora hocche */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary: #1C1C1C;      /* Royal Black */
+  --color-gold: #D4AF37;         /* Gold Accent */
+  --color-gray: #B1B1B1;         /* Warm Gray */
+  --color-bg: #F8F6F0;           /* Ivory White Background */
+  --color-highlight: #3B3CFF;     /* Royal Blue */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Default body style set kora hocche */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Poppins', sans-serif; /* Body-r jonno Poppins font */
+  background-color: var(--color-bg);   /* Background color Ivory White */
+  color: var(--color-primary);         /* Text color Royal Black */
 }
+
+/* Sob heading-er jonno Playfair Display font set kora hocche */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
